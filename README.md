@@ -4,6 +4,8 @@ Browser-based 3D digital twin of a distribution centre: configurable layout,
 selective racking with ~6,700 simulated pallet positions, a 17-door dock face,
 yard traffic, forklifts, pack operatives and a deterministic simulation clock.
 
+![Warehouse digital twin: overview of the application dashboard](docs/references/sample-warehouse-overview.png)
+
 See [AGENTS.md](AGENTS.md) for project guidelines and
 [docs/architecture](docs/architecture) for design decisions.
 
